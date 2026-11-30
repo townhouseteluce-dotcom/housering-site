@@ -1510,9 +1510,10 @@ html.js [data-reveal].in{opacity:1;transform:none}
   <div class="quickbar-inner">
     <a href="#lineup" data-quick="lineup"><i>01</i>모듈러 라인업</a>
     <a href="#properties" data-quick="properties"><i>02</i>분양 현장</a>
-    <a href="#estimate" data-quick="estimate"><i>03</i>무료 출장 견적</a>
-    <a href="#press" data-quick="press"><i>04</i>보도자료</a>
-    <a href="#booking" data-quick="booking"><i>05</i>방문 예약</a>
+    <a href="#tour" data-quick="tour"><i>03</i>2시간 비교 투어</a>
+    <a href="#estimate" data-quick="estimate"><i>04</i>무료 출장 견적</a>
+    <a href="#press" data-quick="press"><i>05</i>보도자료</a>
+    <a href="#booking" data-quick="booking"><i>06</i>방문 예약</a>
   </div>
 </nav>
 
@@ -2758,7 +2759,7 @@ html.js [data-reveal].in{opacity:1;transform:none}
   quickLinks.forEach(function(a){
     a.addEventListener('click', function(){ centerQuick(a); });
   });
-  var sections = ['showroom','lineup','properties','compare','estimate','services','process','press','channel','booking','contact'].map(function(id){
+  var sections = ['showroom','lineup','properties','tour','compare','estimate','services','process','b2b','press','channel','booking','contact'].map(function(id){
     return document.getElementById(id);
   }).filter(Boolean);
   function paintActive(){
