@@ -47,6 +47,7 @@ body{
   font-weight:400;line-height:1.65;letter-spacing:-0.012em;
   -webkit-font-smoothing:antialiased;
   overflow-x:hidden;
+  word-break:keep-all;overflow-wrap:break-word;
 }
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
@@ -153,6 +154,10 @@ body.locked{overflow:hidden}
 .hfact b{color:#fff;font-size:clamp(19px,2vw,25px);font-weight:800;letter-spacing:-0.03em;line-height:1.2}
 .hfact b em{font-style:normal;font-size:.62em;font-weight:700;margin-left:3px;color:var(--gold-l)}
 .hfact span{font-size:11.5px;color:rgba(255,255,255,.5);letter-spacing:.01em}
+.hero-scroll{position:absolute;left:50%;bottom:128px;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:7px;color:rgba(255,255,255,.52);font-size:9px;font-weight:700;letter-spacing:.24em;transition:color .2s}
+.hero-scroll:hover{color:#fff}
+.hero-scroll svg{animation:hsbounce 1.8s ease-in-out infinite}
+@keyframes hsbounce{0%,100%{transform:translateY(0);opacity:.75}50%{transform:translateY(5px);opacity:1}}
 
 /* ── section base ── */
 .sec{position:relative;padding:clamp(82px,9.6vw,132px) 0}
@@ -383,7 +388,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
 /* ── reveal ── */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .85s cubic-bezier(.2,.7,.3,1),transform .85s cubic-bezier(.2,.7,.3,1)}
 .rv.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.hero-media img{transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.hero-media img{transform:none}.hero-scroll svg{animation:none}}
 
 /* ── responsive ── */
 @media (max-width:1180px){
@@ -434,6 +439,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
   .hero-cta{grid-template-columns:1fr 1fr}
   .hero-cta .btn:last-child{grid-column:span 2}
   .hero-facts{display:none}
+  .hero-scroll{bottom:calc(78px + env(safe-area-inset-bottom));font-size:8.5px;gap:5px}
   .sec{padding:72px 0}
   h2{font-size:clamp(27px,7.4vw,38px)}
   .about-media{padding:0 18px 28px 0}
@@ -582,6 +588,10 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
       <div class="hfact"><b>2<em>세대</em></b><span>즉시 입주 잔여</span></div>
     </div>
   </div>
+  <a class="hero-scroll" href="#about" aria-label="단지 소개로 이동">
+    <span>SCROLL</span>
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
 </section>
 
 <!-- ABOUT -->
