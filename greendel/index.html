@@ -84,7 +84,7 @@ p{margin:0}
 .hd:not(.scrolled){background:linear-gradient(180deg,rgba(8,10,7,.8) 0%,rgba(8,10,7,.46) 58%,rgba(8,10,7,0) 100%)}
 .hd:not(.scrolled) .brand,.hd:not(.scrolled) .nav a{text-shadow:0 1px 12px rgba(0,0,0,.55)}
 .hd:not(.scrolled) .hd-tel{background:rgba(8,10,7,.34)}
-.hd-in{max-width:1360px;margin:0 auto;height:var(--hd);padding:0 30px;display:flex;align-items:center;gap:26px}
+.hd-in{max-width:var(--max);margin:0 auto;height:var(--hd);padding:0 28px;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:16px;letter-spacing:-0.02em;transition:color .35s;flex:0 0 auto}
 .brand svg{flex:0 0 auto;opacity:.95}
 .brand-t{display:flex;flex-direction:column;line-height:1.05}
@@ -391,6 +391,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.hero-media img{transform:none}.hero-scroll svg{animation:none}}
 
 /* ── responsive ── */
+@media (min-width:1025px){.hero-scroll{display:none}}
 @media (max-width:1180px){
   .nav{gap:18px}
   .hd-in{gap:18px;padding:0 22px}
