@@ -73,13 +73,14 @@ p{margin:0}
 .btn-gold:hover{background:#94702f}
 .btn-outline{border:1px solid rgba(255,255,255,.36);color:#fff;background:rgba(255,255,255,.05);backdrop-filter:blur(4px)}
 .btn-outline:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.6)}
-.btn-line{border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn-line{border:1px solid #cfc4b1;color:var(--ink);background:#fff}
 .btn-line:hover{border-color:var(--ink)}
 .btn-ink{background:var(--ink);color:#fff}
 .btn-ink:hover{background:#2a2e26}
 
 /* ── header ── */
 .hd{position:fixed;inset:0 0 auto;z-index:90;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
+.hd:not(.scrolled){background:linear-gradient(180deg,rgba(8,10,7,.58) 0%,rgba(8,10,7,.22) 62%,rgba(8,10,7,0) 100%)}
 .hd-in{max-width:1360px;margin:0 auto;height:var(--hd);padding:0 30px;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:16px;letter-spacing:-0.02em;transition:color .35s;flex:0 0 auto}
 .brand svg{flex:0 0 auto;opacity:.95}
@@ -135,8 +136,8 @@ body.locked{overflow:hidden}
 .hero-price b{font-size:15.5px;font-weight:800;color:#fff;letter-spacing:-0.02em}
 .hero-price b.gold{color:var(--gold-l)}
 .hero-price i{width:1px;height:14px;background:rgba(255,255,255,.22)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.hero-cta .btn{flex:1 1 158px}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:30px}
+.hero-cta .btn{padding:0 14px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
 .hero-meta li{font-size:12px;font-weight:600;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 12px}
 .hero-media{grid-column:2;grid-row:1;position:relative;z-index:1;overflow:hidden;background:#20241d}
@@ -169,8 +170,8 @@ body.locked{overflow:hidden}
 /* ── about ── */
 .about{display:grid;grid-template-columns:.98fr 1.02fr;gap:clamp(34px,6vw,86px);align-items:center}
 .about-media{position:relative;padding:0 24px 34px 0}
-.about-main{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:var(--r);background:#ddd}
-.about-sub{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:4/3;object-fit:cover;border:9px solid var(--paper);border-radius:16px;box-shadow:0 24px 50px -30px rgba(0,0,0,.5);background:#ddd}
+.about-main{width:100%;height:auto;aspect-ratio:4/4.25;object-fit:cover;border-radius:var(--r);background:#ddd}
+.about-sub{position:absolute;right:0;bottom:0;width:46%;height:auto;aspect-ratio:4/3;object-fit:cover;border:9px solid var(--paper);border-radius:16px;box-shadow:0 24px 50px -30px rgba(0,0,0,.5);background:#ddd}
 .about-badge{position:absolute;left:18px;top:18px;background:rgba(17,19,15,.84);backdrop-filter:blur(8px);color:#fff;border-radius:10px;padding:12px 16px;font-size:12px;font-weight:600;line-height:1.5;border:1px solid rgba(255,255,255,.14)}
 .about-badge b{display:block;font-size:22px;font-weight:800;color:var(--gold-l);letter-spacing:-0.03em;line-height:1.1;margin-bottom:3px}
 .about-txt h2{margin-top:16px}
@@ -311,9 +312,8 @@ body.locked{overflow:hidden}
 .map-links a:hover{background:rgba(255,255,255,.13)}
 .map-links a.naver{background:#03c75a;border-color:#03c75a;color:#fff}
 .map-links a.naver:hover{background:#02b350}
-.loc-shots{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.15fr .85fr;gap:11px;min-height:430px}
+.loc-shots{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:11px;min-height:460px}
 .loc-shot{position:relative;overflow:hidden;border-radius:14px;background:#222}
-.loc-shot:first-child{grid-row:span 2}
 .loc-shot img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .loc-shot:hover img{transform:scale(1.04)}
 .loc-shot span{position:absolute;left:12px;bottom:12px;font-size:11px;font-weight:600;color:#fff;background:rgba(0,0,0,.45);backdrop-filter:blur(4px);padding:5px 10px;border-radius:6px}
@@ -424,7 +424,8 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
   .hero-eyebrow{font-size:11px;padding:7px 12px}
   .hero-sub{margin-top:20px}
   .hero-price{padding:12px 14px;gap:8px 12px}
-  .hero-cta .btn{flex:1 1 100%}
+  .hero-cta{grid-template-columns:1fr 1fr}
+  .hero-cta .btn:last-child{grid-column:span 2}
   .hero-facts .wrap{grid-template-columns:1fr 1fr;gap:16px 18px;padding:18px 20px}
   .hfact:nth-child(3){border-left:0;padding-left:0}
   .hfact b{font-size:20px}
@@ -582,8 +583,8 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
   <div class="wrap">
     <div class="about">
       <div class="about-media rv">
-        <img class="about-main" src="assets/ex1.jpg" alt="파주 그린델 타운하우스 세대 외관 — 넓은 잔디마당과 테라스" width="896" height="944" loading="lazy">
-        <img class="about-sub" src="assets/lawn.jpg" alt="세대 잔디마당과 데크" width="900" height="675" loading="lazy">
+        <img class="about-main" src="assets/ex2.jpg" alt="파주 그린델 타운하우스 세대 외관 — 넓은 잔디마당과 테라스" width="900" height="1200" loading="lazy">
+        <img class="about-sub" src="assets/living-atrium.jpg" alt="복층 구조의 거실" width="900" height="1200" loading="lazy">
         <div class="about-badge"><b>70세대</b>1·2차가 이미 완성되어<br>지금 생활하고 있습니다</div>
       </div>
       <div class="about-txt rv">
@@ -635,7 +636,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
         <a class="go" href="#visit">방문 예약하기 →</a>
       </article>
       <article class="bcard b-c rv">
-        <div class="bimg"><img src="assets/multi.jpg" alt="지하 14평 멀티룸" width="900" height="1200" loading="lazy"></div>
+        <div class="bimg"><img src="assets/multi2.jpg" alt="지하 14평 멀티룸" width="900" height="1200" loading="lazy"></div>
         <div class="bbody">
           <span class="bnum">03 — MULTI ROOM</span>
           <h3>지하 14평 멀티룸</h3>
@@ -683,7 +684,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
       <div class="film-meta"><b>FILM TOUR</b><span>약 55초 · 무음 영상</span></div>
     </div>
     <div class="player rv" id="player">
-      <video id="film" poster="assets/film-poster.jpg" preload="none" playsinline webkit-playsinline loop muted controlslist="nodownload" aria-label="파주 그린델 타운하우스 투어 영상">
+      <video id="tourVideo" poster="assets/film-poster.jpg" preload="none" playsinline webkit-playsinline loop muted controlslist="nodownload" aria-label="파주 그린델 타운하우스 투어 영상">
         <source src="assets/film.mp4" type="video/mp4">
         브라우저가 동영상을 지원하지 않습니다.
       </video>
@@ -834,6 +835,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
         <div class="loc-shot"><img src="assets/river.jpg" alt="공릉천 수변 산책로" width="900" height="1200" loading="lazy"><span>공릉천 산책로</span></div>
         <div class="loc-shot"><img src="assets/mart.jpg" alt="신밧드 식자재마트" width="900" height="1200" loading="lazy"><span>신밧드 식자재마트</span></div>
         <div class="loc-shot"><img src="assets/yard.jpg" alt="세대 잔디마당" width="900" height="1200" loading="lazy"><span>잔디마당</span></div>
+        <div class="loc-shot"><img src="assets/garage3.jpg" alt="저녁의 그린델 단지" width="896" height="1027" loading="lazy"><span>저녁의 마을</span></div>
       </div>
     </div>
   </div>
@@ -944,7 +946,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
   var hd=d.getElementById('hd');
   var topBtn=d.getElementById('topBtn');
   var player=d.getElementById('player');
-  var video=d.getElementById('film');
+  var video=d.getElementById('tourVideo');
   var playBtn=d.getElementById('playBtn');
 
   /* header state */
