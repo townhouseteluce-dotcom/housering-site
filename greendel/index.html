@@ -80,7 +80,9 @@ p{margin:0}
 
 /* ── header ── */
 .hd{position:fixed;inset:0 0 auto;z-index:90;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
-.hd:not(.scrolled){background:linear-gradient(180deg,rgba(8,10,7,.58) 0%,rgba(8,10,7,.22) 62%,rgba(8,10,7,0) 100%)}
+.hd:not(.scrolled){background:linear-gradient(180deg,rgba(8,10,7,.8) 0%,rgba(8,10,7,.46) 58%,rgba(8,10,7,0) 100%)}
+.hd:not(.scrolled) .brand,.hd:not(.scrolled) .nav a{text-shadow:0 1px 12px rgba(0,0,0,.55)}
+.hd:not(.scrolled) .hd-tel{background:rgba(8,10,7,.34)}
 .hd-in{max-width:1360px;margin:0 auto;height:var(--hd);padding:0 30px;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:16px;letter-spacing:-0.02em;transition:color .35s;flex:0 0 auto}
 .brand svg{flex:0 0 auto;opacity:.95}
@@ -141,7 +143,7 @@ body.locked{overflow:hidden}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
 .hero-meta li{font-size:12px;font-weight:600;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 12px}
 .hero-media{grid-column:2;grid-row:1;position:relative;z-index:1;overflow:hidden;background:#20241d}
-.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%;transform:scale(1.015)}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%;transform:scale(1.015);filter:saturate(.9) contrast(1.02)}
 .hero-media::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#11130f 0%,rgba(17,19,15,.82) 8%,rgba(17,19,15,.18) 34%,rgba(17,19,15,0) 62%)}
 .hero-media::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(12,14,10,.9) 0%,rgba(12,14,10,.15) 34%,rgba(12,14,10,0) 60%)}
 .hero-facts{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(255,255,255,.12);background:rgba(12,14,10,.55);backdrop-filter:blur(10px)}
@@ -303,7 +305,7 @@ body.locked{overflow:hidden}
 .dist li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:15px 2px;border-bottom:1px solid rgba(255,255,255,.12)}
 .dist .name{font-size:14px;font-weight:600;color:rgba(255,255,255,.78)}
 .dist .time{font-size:20px;font-weight:800;letter-spacing:-0.03em;color:#fff;white-space:nowrap}
-.dist .time small{font-size:11px;font-weight:500;color:rgba(255,255,255,.42);margin-left:6px;letter-spacing:0}
+.dist .time small{font-size:11.5px;font-weight:500;color:rgba(255,255,255,.45);margin-left:9px;letter-spacing:0}
 .loc-note{margin-top:14px;font-size:11.5px;color:rgba(255,255,255,.38)}
 .loc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .loc-chips span{font-size:12px;font-weight:600;color:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 13px}
@@ -329,9 +331,12 @@ body.locked{overflow:hidden}
 .step strong{display:block;font-size:13.5px;font-weight:700;letter-spacing:-0.02em;line-height:1.45}
 .visit-phone{margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}
 .visit-phone span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
-.visit-phone a{display:inline-flex;align-items:center;gap:10px;margin-top:6px;font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-0.03em;color:var(--ink);line-height:1.2}
-.visit-phone a svg{color:var(--gold)}
-.visit-phone a:hover{color:var(--gold)}
+.visit-phone .tel-link{display:inline-flex;align-items:center;gap:10px;margin-top:6px;font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-0.03em;color:var(--ink);line-height:1.2}
+.visit-phone .tel-link svg{color:var(--gold)}
+.visit-phone .tel-link:hover{color:var(--gold)}
+.visit-phone a.btn-gold{color:#fff}
+.visit-phone a.btn-gold:hover{color:#fff}
+.visit-phone .btn{min-width:150px}
 .visit-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
 .visit-hours{margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.8}
 .visit-media{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;background:#ddd}
@@ -479,7 +484,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
   .loc-shots{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;min-height:340px}
   .loc-shot:first-child{grid-row:span 1}
   .loc-shot span{font-size:10px;left:8px;bottom:8px;padding:4px 8px}
-  .visit-phone a{font-size:29px}
+  .visit-phone .tel-link{font-size:29px}
   .lb .lb-cap{font-size:11px;padding:0 16px}
 }
 </style>
@@ -834,7 +839,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
       <div class="loc-shots rv">
         <div class="loc-shot"><img src="assets/river.jpg" alt="공릉천 수변 산책로" width="900" height="1200" loading="lazy"><span>공릉천 산책로</span></div>
         <div class="loc-shot"><img src="assets/mart.jpg" alt="신밧드 식자재마트" width="900" height="1200" loading="lazy"><span>신밧드 식자재마트</span></div>
-        <div class="loc-shot"><img src="assets/yard.jpg" alt="세대 잔디마당" width="900" height="1200" loading="lazy"><span>잔디마당</span></div>
+        <div class="loc-shot"><img src="assets/yard.jpg" alt="세대 마당과 테라스" width="900" height="1200" loading="lazy"><span>마당과 테라스</span></div>
         <div class="loc-shot"><img src="assets/garage3.jpg" alt="저녁의 그린델 단지" width="896" height="1027" loading="lazy"><span>저녁의 마을</span></div>
       </div>
     </div>
@@ -856,7 +861,7 @@ footer .copy{margin-top:20px;font-size:11px;color:rgba(255,255,255,.26)}
         </div>
         <div class="visit-phone">
           <span>분양 문의</span>
-          <a href="tel:01048257879">
+          <a class="tel-link" href="tel:01048257879">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.5h2.2l1.5 3.7-1.9 1.3a11 11 0 0 0 5.1 5.1l1.3-1.9 3.7 1.5v2.2c0 1.4-1.1 2.5-2.5 2.5C9.6 17.9 6.1 14.4 4.1 6c0-1.4 1.1-2.5 2.5-2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
             010-4825-7879
           </a>
