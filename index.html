@@ -3611,9 +3611,10 @@ body.go-lock{overflow:hidden}
   if (!modal) return;
   if (location.search.indexOf('nopop') > -1) return; /* 검수용: ?nopop */
   var KEY = 'hr_easywhite_notice_off';
+  var forceOpen = location.search.indexOf('popup=1') > -1; /* 검수용: ?popup=1 */
   var d = new Date();
   var stamp = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
-  try { if (localStorage.getItem(KEY) === stamp) return; } catch(e){}
+  if (!forceOpen){ try { if (localStorage.getItem(KEY) === stamp) return; } catch(e){} }
 
   var closeBtn = document.getElementById('goClose');
   var dismissBtn = document.getElementById('goDismiss');
