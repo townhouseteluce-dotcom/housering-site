@@ -92,6 +92,36 @@
 .lay-txt p b{color:var(--navy)}
 .lay-txt .lay-note{display:block;margin-top:12px;font-size:12.2px;color:var(--muted);line-height:1.7}
 
+/* 모델 라인업 */
+.mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mod-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-s);display:flex;flex-direction:column;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.mod-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-m);border-color:var(--line-gold)}
+.mc-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(150deg,#101C38,#1B2B4D)}
+.mc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s cubic-bezier(.2,.7,.3,1)}
+.mod-card:hover .mc-img img{transform:scale(1.045)}
+.mc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,32,.66) 0%,rgba(8,15,32,.22) 20%,rgba(8,15,32,0) 46%);pointer-events:none}
+.mc-size{position:absolute;left:10px;bottom:10px;z-index:2;font-size:11.5px;font-weight:800;letter-spacing:.01em;padding:4px 10px;border-radius:999px;background:rgba(10,19,41,.76);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.mc-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.mc-body h3{font-size:16.5px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.35}
+.mc-body h3 small{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+.mc-body p{font-size:13.2px;line-height:1.7;color:var(--ink-2)}
+.mc-spec{list-style:none;margin:auto 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.mc-spec li{font-size:11.8px;color:var(--muted);line-height:1.6}
+.mc-spec b{color:var(--ink-2);font-weight:700;margin-right:5px}
+.mod-wide{grid-column:1/-1;display:grid;grid-template-columns:1.05fr 1fr;background:#fff;border:1px solid var(--line-gold);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-s)}
+.mod-wide .mc-img{aspect-ratio:16/9;height:100%}
+.mod-wide .mc-body{padding:24px 24px 26px;gap:10px}
+.mod-wide h3{font-size:20px}
+.mod-wide .mc-eyebrow{font-size:10.5px;letter-spacing:.18em;font-weight:800;color:#8E6C36}
+@media (max-width:1024px){
+  .mod-grid{grid-template-columns:repeat(2,1fr)}
+  .mod-wide{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .mod-grid{grid-template-columns:1fr}
+  .mod-wide .mc-body{padding:18px 16px 20px}
+}
+
 /* 입지 facts */
 .fact-table td b{white-space:nowrap}
 
@@ -208,6 +238,7 @@
     <nav class="lp-nav" aria-label="주요 섹션">
       <a href="#why">입지·강점</a>
       <a href="#lineup">구성</a>
+      <a href="#models">모델</a>
       <a href="#lots">11세대 배치</a>
       <a href="#location">교통·학군</a>
       <a href="#gallery">조감도</a>
@@ -371,6 +402,138 @@
       </article>
     </div>
     <p class="notice"><b>모델명과 구성은 부경아리아 라인업 및 현장 안내 기준입니다.</b> 실제 적용 모델, 마감 사양, 옵션(키친가든·데크 등)은 필지와 계약 조건에 따라 달라질 수 있으므로 상담 시 확정 내용을 확인해 주세요.</p>
+  </div>
+</section>
+
+<section class="section tight" id="models">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow on-light">Bukyung Aria · 6 Models</span>
+        <h2 class="title">부경아리아 모듈러 라인업<br><span class="thin">8개 필지에 맞춰 고르는 6가지 모델</span></h2>
+        <p class="lead">입구 1번 필지는 루나 17, 2번 필지는 아모라 10으로 정해져 있습니다. 나머지 모듈러 필지는 아래 6개 모델 가운데 필지 규모와 생활 방식에 맞춰 고르실 수 있습니다.</p>
+      </div>
+      <div class="sec-head-actions">
+        <a class="btn btn-line" href="tel:+821048257879"><svg aria-hidden="true"><use href="#i-phone"/></svg>모델별 상담</a>
+      </div>
+    </div>
+
+    <div class="mod-grid">
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/amora.jpg" alt="부경아리아 아모라 10평형 모듈러 외관" width="1000" height="388" loading="lazy" decoding="async">
+          <span class="mc-size">10평형 · 단층</span>
+        </div>
+        <div class="mc-body">
+          <h3>아모라 10 <small>AMORA · 10평</small></h3>
+          <p>거실·주방·침실·욕실이 한 줄로 이어지는 단층 모델. 10평 안에 생활 동선을 담았습니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>9.80×3.50m · 10.60×3.24m (TYPE 1·2)</li>
+            <li><b>사양</b>준불연 우레탄 패널 단열 · KCC 이중창</li>
+            <li><b>배치</b>입구 2번 필지 · 키친가든·데크 추가</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/lego.jpg" alt="부경아리아 레고 10평형 복층 모듈러 외관" width="1000" height="447" loading="lazy" decoding="async">
+          <span class="mc-size">10평형 · 복층 포함 14평</span>
+        </div>
+        <div class="mc-body">
+          <h3>레고 10 <small>LEGO · 복층형</small></h3>
+          <p>농촌체류형쉼터로도 쓰는 복층형. 1층에 생활 공간, 복층에 침실을 두어 공간을 나눕니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>단동 9.80×3.50m · 복층 4.50×3.50m</li>
+            <li><b>사양</b>복층유리 적용 · 복층 침실</li>
+            <li><b>적합</b>세컨하우스 · 나홀로 쉼터</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/prime20.jpg" alt="부경아리아 프라임 20평형 모듈러 외관" width="1000" height="386" loading="lazy" decoding="async">
+          <span class="mc-size">20평형 · 단층</span>
+        </div>
+        <div class="mc-body">
+          <h3>프라임 20 <small>PRIME 20 · 20평</small></h3>
+          <p>침실 두 개와 다용도실을 갖춘 단층 모델. 가족이 함께 사는 실거주 기본형입니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>A동 9.8×3.5m · B동 9.8×3.5m</li>
+            <li><b>구성</b>거실·주방·침실 2·욕실 1·다용도실</li>
+            <li><b>사양</b>우레탄패널 외장 · 현대 3중유리 창호</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/prime24.jpg" alt="부경아리아 프라임 24평형 모듈러 외관" width="1000" height="386" loading="lazy" decoding="async">
+          <span class="mc-size">24평형 · 단층</span>
+        </div>
+        <div class="mc-body">
+          <h3>프라임 24 <small>PRIME · 24평</small></h3>
+          <p>11.6m 두 동을 나란히 붙인 넓은 단층. 거실 폭을 길게 쓰는 평면입니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>A동·B동 각 11.6×3.5m</li>
+            <li><b>구성</b>거실·주방·침실 2·욕실·다용도실</li>
+            <li><b>사양</b>준불연 우레탄 패널 · KCC 이중창</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/luna24.jpg" alt="부경아리아 루나 24평형 복층 모듈러 외관" width="1000" height="433" loading="lazy" decoding="async">
+          <span class="mc-size">24평형 · 복층형</span>
+        </div>
+        <div class="mc-body">
+          <h3>루나 24 <small>LUNA 24 · 복층형</small></h3>
+          <p>ㄱ자로 꺾인 복층형. 1층에 침실과 욕실 두 개, 복층에 침실과 창고를 둡니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>9.8×3.5 · 7.1×3.5m · 데크 4.3×3.5m</li>
+            <li><b>구성</b>욕실 2 · 복층 침실·창고</li>
+            <li><b>사양</b>외장 우레탄패널 · LED 간접조명</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/frame27.jpg" alt="부경아리아 프레임 27평형 2층 모듈러 외관" width="1000" height="498" loading="lazy" decoding="async">
+          <span class="mc-size">27평형 · 2층</span>
+        </div>
+        <div class="mc-body">
+          <h3>프레임 27 <small>FRAME · 27평 2층</small></h3>
+          <p>2층 규모를 그대로 쓰는 모델. 층마다 거실·주방·침실을 두어 세대를 나눠 쓰는 구성도 가능합니다.</p>
+          <ul class="mc-spec">
+            <li><b>규모</b>A동 9.8×3.5m · B동 6.5×3.5m</li>
+            <li><b>구성</b>1F 침실 2·욕실 2·다용도실 / 2F 침실 1·욕실</li>
+            <li><b>사양</b>루프테라스·대형 창호</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="mod-wide">
+        <div class="mc-img">
+          <img src="../assets/easywhite/models/luna17-garden.jpg" alt="1번 필지 루나 17 앞마당 파이어핏 정원 연출 예시" width="1000" height="575" loading="lazy" decoding="async">
+          <span class="mc-size">LOT 01 · 입구 첫 자리</span>
+        </div>
+        <div class="mc-body">
+          <span class="mc-eyebrow">LOT 01 · LUNA 17</span>
+          <h3>1번 필지 — 루나 17 + 앞마당 정원</h3>
+          <p>입구 첫 자리입니다. 루나 17을 앉히고 앞마당에 파이어핏과 좌석을 둔 연출 예시입니다. 중앙 도로를 사이에 두고 정원이 마주 보는 배치라, 1번 필지의 앞마당이 단지 첫인상을 만듭니다.</p>
+          <ul class="mc-spec">
+            <li><b>모델</b>루나 17 (LUNA 15/17) · 마당을 거실로 들이는 평면</li>
+            <li><b>필지</b>입구 1번 · 키친가든·데크·파이어핏 연출 가능</li>
+          </ul>
+          <span class="lay-note">연출 예시 이미지입니다. 실제 조경·가구·시공 범위는 상담 시 확정됩니다.</span>
+        </div>
+      </article>
+    </div>
+
+    <p class="notice"><b>표시 사양은 부경아리아 카탈로그 기준 대표 사양입니다.</b> 단열 두께와 창호 등급은 지역별 열관류율 기준에 맞춰 적용되고, 모델·마감·옵션은 필지와 계약 조건에 따라 달라질 수 있습니다.</p>
   </div>
 </section>
 
