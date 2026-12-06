@@ -612,8 +612,14 @@
     var sms = document.getElementById('cfSms');
     sms.setAttribute('href', href);
     document.getElementById('cfResult').classList.add('is-open');
-    if(window.gtag){ gtag('event','booking_click',{method:'sms_form',interest:type,preferred_time:time,page_location:location.href,page_path:location.pathname}); }
-    window.location.href = href;
+    var moved = false;
+    function openSms(){ if(moved) return; moved = true; window.location.href = href; }
+    if(window.gtag){
+      gtag('event','booking_click',{method:'sms_form',interest:type,preferred_time:time,page_location:location.href,page_path:location.pathname,transport_type:'beacon',event_callback:openSms});
+      setTimeout(openSms, 800);
+    } else {
+      openSms();
+    }
   });
 })();
 </script>
