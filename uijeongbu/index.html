@@ -74,6 +74,7 @@
     {"@type":"Question","name":"지역주택조합은 어떤 사업인가요?","acceptedAnswer":{"@type":"Answer","text":"지역주택조합은 조합원이 토지를 확보하고 사업을 추진해 분양가를 낮추는 방식입니다. 본 단지는 지역주택조합(가칭) 사업으로, 사업 일정·조건·분담금은 조합 규약과 인허가 절차에 따릅니다. 추진 현황과 조합 규약은 계약 전에 서면으로 확인하시길 권합니다."}},
     {"@type":"Question","name":"조합원 자격은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"지역주택조합 조합원 자격은 조합 규약과 모집공고에 따릅니다. 일반적으로 해당 지역 무주택 세대주 등 일정 요건이 적용되며, 예외와 세부 기준이 있으므로 본인 상황은 상담 시 확인하셔야 합니다."}},
     {"@type":"Question","name":"분담금이 추가로 나오나요?","acceptedAnswer":{"@type":"Answer","text":"지역주택조합 사업은 토지 확보 상황과 공사비에 따라 분담금이 정해지고, 사업 진행 과정에서 조정될 수 있습니다. 본 페이지에 표시된 금액은 현장 안내 기준이며, 확정 금액과 납부 일정은 조합 규약과 계약서로 확인하셔야 합니다."}},
+    {"@type":"Question","name":"계약 후 청약을 철회할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"주택법 제11조의6에 따라 가입비등을 예치한 날부터 30일 이내에 가입에 관한 청약을 철회할 수 있습니다. 철회를 이유로 위약금이나 손해배상을 청구할 수 없고, 철회 요청서를 받은 모집주체는 7일 이내에 예치기관에 반환을 요청해야 합니다. 기산일은 계약일이 아니라 가입비등을 예치한 날이며, 철회 요청서 서식과 반환 절차는 계약서·조합 규약과 함께 확인하시기 바랍니다."}},
     {"@type":"Question","name":"GTX-C는 언제 개통되나요?","acceptedAnswer":{"@type":"Answer","text":"GTX-C는 예정 사업으로, 의정부 방면 노선과 개통 시점은 국가 철도망 계획과 관계기관 협의에 따라 정해집니다. 본 단지는 1호선 의정부역 생활권으로 안내되고 있으며, GTX-C 개통 시점은 확정되지 않았습니다."}},
     {"@type":"Question","name":"방문 상담은 어떻게 신청하나요?","acceptedAnswer":{"@type":"Answer","text":"방문 상담은 100% 사전예약제로 운영됩니다. 010-4825-7879로 전화하시거나 문자·상담 신청으로 이름과 연락처를 남겨 주시면 가능한 시간을 안내해 드립니다."}}
   ]
@@ -118,6 +119,11 @@
 .form-result .fr-actions .btn{padding:11px 16px;font-size:13.5px}
 .uji-legal,.cta .form-card .uji-legal{margin-top:18px;padding:15px 17px;border:1px solid var(--line-gold);border-radius:12px;background:#FBF6EA;font-size:12.2px;line-height:1.8;color:#4A5368}
 .uji-legal b,.cta .form-card .uji-legal b{color:var(--navy)}
+.uji-notice{margin-top:22px;padding:clamp(16px,2.4vw,22px);border:1px solid var(--line);border-radius:14px;background:#fff}
+.uji-notice>b{display:block;font-size:13.5px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.uji-notice ul{margin-top:10px;padding:0;list-style:none;display:grid;gap:9px}
+.uji-notice li{font-size:12.5px;line-height:1.75;color:var(--muted)}
+.uji-notice li b{color:var(--navy);font-weight:700}
 .cta .form-card p.fc-sub{color:var(--muted)}
 .kicker{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .kicker span{font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;background:var(--cream-2);border:1px solid var(--line);color:var(--ink-2)}
@@ -445,6 +451,15 @@
         </div>
       </div>
     </div>
+
+    <div class="uji-notice" role="note" aria-label="지역주택조합 계약 전 확인 사항">
+      <b>계약 전에 확인하실 것 — 청약 철회·사업 단계·분담금</b>
+      <ul>
+        <li><b>청약 철회</b> — 주택법 제11조의6에 따라 가입비등을 예치한 날부터 <b>30일 이내</b>에는 청약을 철회할 수 있고, 철회를 이유로 위약금·손해배상을 청구할 수 없습니다. 철회 요청서 제출과 반환 절차는 법령과 계약서에 적힌 방식으로 진행됩니다.</li>
+        <li><b>사업 단계</b> — 지구단위계획·교통영향평가·경관심의 등 <b>의정부시 협의를 진행해 온 단계</b>이고, 사업승인·착공·입주 시점은 확정되지 않았습니다.</li>
+        <li><b>분담금</b> — 토지 확보 상황과 공사비에 따라 조정될 수 있고, 사업 진행 과정에서 추가 분담금이 발생할 수 있습니다. 확정 금액과 납부 일정은 조합 규약과 계약서로 확인하세요.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -454,7 +469,7 @@
       <div>
         <span class="eyebrow on-light">FAQ</span>
         <h2 class="title">계약 전에 꼭 물어볼 것들</h2>
-        <p class="lead">상담에서 가장 많이 받는 질문 여섯 가지입니다. 답을 그대로 적었습니다.</p>
+        <p class="lead">상담에서 가장 많이 받는 질문 일곱 가지입니다. 답을 그대로 적었습니다.</p>
       </div>
     </div>
     <div class="faq">
@@ -473,6 +488,10 @@
       <details>
         <summary>분담금이 추가로 나오나요?</summary>
         <div class="faq-body">지역주택조합 사업은 토지 확보 상황과 공사비에 따라 <b>분담금이 정해지고 조정될 수 있습니다.</b> 본 페이지에 표시된 금액은 현장 안내 기준이며, 확정 금액과 납부 일정은 조합 규약과 계약서로 확인하셔야 합니다.</div>
+      </details>
+      <details>
+        <summary>계약 후 청약을 철회할 수 있나요?</summary>
+        <div class="faq-body">주택법 제11조의6에 따라 <b>가입비등을 예치한 날부터 30일 이내</b>에 가입에 관한 청약을 철회할 수 있습니다. 철회를 이유로 위약금이나 손해배상을 청구할 수 없고, 철회 요청서를 받은 모집주체는 <b>7일 이내</b>에 예치기관에 반환을 요청해야 합니다. 철회 요청서 서식과 반환 절차는 계약서·조합 규약과 함께 확인하시고, 기산일은 계약일이 아니라 <b>가입비등을 예치한 날</b>입니다.</div>
       </details>
       <details>
         <summary>GTX-C는 언제 개통되나요?</summary>
@@ -566,6 +585,8 @@
       <span class="f-brand"><img src="../assets/logo-mark-gold.png" alt="" width="22" height="26"><b>HOUSE RING</b></span>
       <nav class="f-links" aria-label="관련 페이지">
         <a href="../">하우스링 홈</a>
+        <a href="../greendel/">파주 그린델 타운하우스</a>
+        <a href="../easywhite/">이지화이트 타운하우스</a>
         <a href="../hyangnam/">향남역 그로브 스위첸</a>
         <a href="../lancity/">서동탄역 랜시티</a>
         <a href="tel:+821048257879">010-4825-7879</a>
