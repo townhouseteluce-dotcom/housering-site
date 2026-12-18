@@ -6,7 +6,7 @@
 - 구성: 히어로 → 단지소개 → 프리미엄 → 영상 → 공간안내 → 갤러리 → 입지·생활권 → 방문예약 → FAQ
 - 상단 고정 내비게이션(데스크톱) / 햄버거 드로어(모바일) / 모바일 하단 전화·문자·예약 바
 - 사진: 현장 촬영본 (assets/), 갤러리 라이트박스 지원
-- 영상: assets/film.mp4 (1280×720, 무음, 약 55초, +faststart) · poster assets/film-poster.jpg
+- 영상: assets/film.mp4 (1280×720, 무음, 약 49초, +faststart — 옛 가격 엔드카드 제거본) · poster assets/film-poster.jpg · 2026-12-18 최신 유튜브 쇼츠 2편 임베드
 - 배포: GitHub Pages (main / root), https://housering.co.kr/greendel/
 
 문의 010-4825-7879
