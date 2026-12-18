@@ -628,6 +628,52 @@ table.cond-table td strong { color: var(--ink); }
   "publisher": { "@type": "Organization", "name": "파주 4억대 단독주택", "url": "https://housering.co.kr/greendel/" }
 }
 </script>
+<style>
+
+/* ===== 사전예약 안내 팝업 (2026-12-18) ===== */
+html.rsv-lock, body.rsv-lock{overflow:hidden}
+.rsv-dialog{border:0;padding:18px;margin:0;inset:0;width:100%;height:100%;max-width:none;max-height:none;background:transparent;display:none;align-items:center;justify-content:center;z-index:400;overflow:hidden}
+.rsv-dialog[open]{display:flex}
+.rsv-dialog::backdrop{background:rgba(4,10,7,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.rsv-card{position:relative;width:min(100%,410px);max-height:min(92svh,720px);overflow-y:auto;-webkit-overflow-scrolling:touch;border-radius:22px;padding:24px 20px 14px;text-align:center;box-shadow:0 34px 80px -24px rgba(0,0,0,.7)}
+.rsv-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;cursor:pointer;padding:0;line-height:0}
+.rsv-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.rsv-badge{display:inline-block;margin:0 0 12px;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.rsv-title{margin:0;font-size:21px;line-height:1.36;font-weight:800;letter-spacing:-.02em}
+.rsv-title em{font-style:normal}
+.rsv-desc{margin:8px 0 0;font-size:13px;line-height:1.6}
+.rsv-list{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px;text-align:left}
+.rsv-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 11px;border-radius:11px;font-size:12.5px;line-height:1.5}
+.rsv-list li span{flex:0 0 auto}
+.rsv-list li b{font-weight:800;text-align:right}
+.rsv-actions{display:grid;gap:8px;margin-top:12px}
+.rsv-call{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:9px 10px;border-radius:14px;text-decoration:none;line-height:1.25}
+.rsv-call small{font-size:11px;font-weight:800;letter-spacing:.08em;opacity:.72}
+.rsv-call strong{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.rsv-sub{display:flex;gap:8px}
+.rsv-sub a{flex:1;display:inline-flex;align-items:center;justify-content:center;padding:10px 8px;border-radius:12px;font-size:13px;font-weight:800;text-decoration:none}
+.rsv-note{margin:9px 0 0;font-size:11px;line-height:1.5}
+.rsv-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding-top:8px}
+.rsv-foot button{background:none;border:0;font-size:12.5px;cursor:pointer;padding:6px 4px;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:380px){.rsv-card{padding:20px 15px 12px}.rsv-title{font-size:19px}.rsv-call strong{font-size:20px}.rsv-list li{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.rsv-dialog[open]{animation:none}}
+
+.rsv-greendel .rsv-card{background:linear-gradient(180deg,#1b1f18 0%,#0e100c 100%);color:#f4eedf;border:1px solid rgba(201,164,102,.5)}
+.rsv-greendel .rsv-x{background:rgba(255,255,255,.06);border:1px solid rgba(201,164,102,.45);color:#f4eedf}
+.rsv-greendel .rsv-badge{background:rgba(201,164,102,.16);border:1px solid rgba(201,164,102,.55);color:#e2c48a}
+.rsv-greendel .rsv-title{color:#fff}
+.rsv-greendel .rsv-title em{color:#d9b97f}
+.rsv-greendel .rsv-desc{color:#cbc4b3}
+.rsv-greendel .rsv-list li{background:rgba(255,255,255,.055);border:1px solid rgba(201,164,102,.2)}
+.rsv-greendel .rsv-list li span{color:#c3bba8}
+.rsv-greendel .rsv-list li b{color:#fff}
+.rsv-greendel .rsv-call{background:linear-gradient(135deg,#d3ab66,#a87f3c);color:#1a1408}
+.rsv-greendel .rsv-sub a{border:1px solid rgba(201,164,102,.45);color:#f4eedf;background:rgba(255,255,255,.04)}
+.rsv-greendel .rsv-note{color:#a7a08d}
+.rsv-greendel .rsv-foot{border-top:1px solid rgba(255,255,255,.12)}
+.rsv-greendel .rsv-foot button{color:#b6ae9b}
+
+</style>
 </head>
 <body>
 <a class="skip" href="#about">본문으로 바로가기</a>
@@ -1141,6 +1187,36 @@ table.cond-table td strong { color: var(--ink); }
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </button>
 
+
+<!-- ===== 사전예약 안내 팝업 (100% 사전예약제 · 010-4825-7879) ===== -->
+<dialog class="rsv-dialog rsv-greendel" id="rsvDialog" aria-labelledby="rsvTitle" aria-describedby="rsvDesc">
+  <div class="rsv-card">
+    <button type="button" class="rsv-x" data-rsv-close aria-label="사전예약 안내 팝업 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <p class="rsv-badge">100% 사전예약제</p>
+    <h2 class="rsv-title" id="rsvTitle">방문 전 잔여 세대와<br><em>분양 조건</em>을 확인하세요</h2>
+    <p class="rsv-desc" id="rsvDesc">파주 그린델은 100% 사전예약제로 운영합니다. 방문 전 연락 주시면 잔여 세대와 분양 조건을 바로 안내해 드립니다.</p>
+    <ul class="rsv-list">
+      <li><span>실면적 50평 맞춤건축</span><b>5억 9,900만 원</b></li>
+      <li><span>단지 규모</span><b>1·2차 70세대 완성</b></li>
+      <li><span>주차</span><b>세대별 벙커주차 2대</b></li>
+      <li><span>방문 상담</span><b>100% 사전예약제</b></li>
+    </ul>
+    <div class="rsv-actions">
+      <a class="rsv-call" href="tel:+821048257879"><small>전화 상담</small><strong>010-4825-7879</strong></a>
+      <div class="rsv-sub">
+        <a href="sms:01048257879?body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%ED%8C%8C%EC%A3%BC%20%EA%B7%B8%EB%A6%B0%EB%8D%B8%20%EB%B0%A9%EB%AC%B8%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.">문자 상담</a>
+        <a href="#visit">방문 예약하기</a>
+      </div>
+    </div>
+    <p class="rsv-note">※ 취등록세 등 부대비용은 별도입니다. 세부 조건은 상담·계약서 기준입니다.</p>
+    <div class="rsv-foot">
+      <button type="button" data-rsv-today>오늘 하루 보지 않기</button>
+      <button type="button" data-rsv-close>닫기</button>
+    </div>
+  </div>
+</dialog>
+
+
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
   <button class="lb-x" id="lbX" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
   <button class="lb-nav lb-prev" id="lbPrev" aria-label="이전 사진">‹</button>
@@ -1290,5 +1366,30 @@ table.cond-table td strong { color: var(--ink); }
   topBtn.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
 })();
 </script>
+
+<script>
+/* ===== 사전예약 안내 팝업 (100% 사전예약제) ===== */
+(function(){
+  var dlg = document.getElementById('rsvDialog');
+  if(!dlg || typeof dlg.showModal !== 'function') return;
+  if(location.search.indexOf('nopop') > -1) return;
+  var KEY = 'greendel.rsv.hiddenOn';
+  var force = location.search.indexOf('popup=1') > -1;
+  function today(){ var d=new Date(), p=function(n){return String(n).padStart(2,'0');}; return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); }
+  try { if(!force && localStorage.getItem(KEY) === today()) return; } catch(e){}
+  function close(todayOff){
+    if(todayOff){ try { localStorage.setItem(KEY, today()); } catch(e){} }
+    if(dlg.open) dlg.close();
+  }
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) close(false); });
+  dlg.addEventListener('close', function(){ document.documentElement.classList.remove('rsv-lock'); });
+  Array.prototype.forEach.call(dlg.querySelectorAll('[data-rsv-close]'), function(b){ b.addEventListener('click', function(){ close(false); }); });
+  var tb = dlg.querySelector('[data-rsv-today]');
+  if(tb) tb.addEventListener('click', function(){ close(true); });
+  Array.prototype.forEach.call(dlg.querySelectorAll('a[href]'), function(a){ a.addEventListener('click', function(){ close(false); }); });
+  window.setTimeout(function(){ if(!dlg.open){ dlg.showModal(); document.documentElement.classList.add('rsv-lock'); } }, 700);
+})();
+</script>
+
 </body>
 </html>
