@@ -22,8 +22,13 @@
   </url>
   <url>
     <loc>https://housering.co.kr/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/downtown-housing-complex-2026/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/highway-plan-2027/</loc>
@@ -77,7 +82,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
