@@ -234,3 +234,29 @@ table.price tr:last-child td{border-bottom:0}
   *{transition:none !important;animation:none !important}
   html{scroll-behavior:auto}
 }
+
+/* ---------- topic tags (2026-12-22) ---------- */
+.tagbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 clamp(20px,3vw,28px)}
+.tagbar .label{font-size:11px;font-weight:700;letter-spacing:.12em;color:#8E6C36;margin-right:4px;text-transform:uppercase}
+.tagbar a{display:inline-flex;align-items:center;font-size:12.5px;line-height:1.3;padding:7px 12px;border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.18s}
+.tagbar a:hover{border-color:var(--line-gold);color:#8E6C36}
+.tagbar a.on{background:var(--navy);border-color:var(--navy);color:#FBF7EE;font-weight:700}
+.tagbar a.tag-hub-link{color:#8E6C36;border-color:var(--line-gold);font-weight:600}
+.tag-list{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:32px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.tag-list .tlabel{font-size:11px;font-weight:700;letter-spacing:.12em;color:#8E6C36;margin-right:4px}
+.tag-chip{display:inline-flex;align-items:center;font-size:12.5px;line-height:1.3;padding:6px 11px;border:1px solid var(--line-gold);background:#fff;color:#8E6C36;transition:.18s}
+.tag-chip:hover{background:var(--navy);border-color:var(--navy);color:#FBF7EE}
+.tag-all-link{margin-left:4px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line)}
+.tag-all-link:hover{color:#8E6C36}
+.crumb-tag{padding:0 0 16px;font-size:12px;color:var(--muted)}
+.crumb-tag a:hover{color:#8E6C36}
+.crumb-tag span{color:var(--ink-2)}
+.tag-index{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px 22px}
+.tag-index li{display:flex;flex-direction:column;gap:5px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tag-pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy)}
+.tag-pill:hover{color:#8E6C36}
+.tag-pill span{font-size:11px;font-weight:600;color:#8E6C36;border:1px solid var(--line-gold);padding:1px 6px}
+.tag-samples{font-size:12px;line-height:1.7;color:var(--muted)}
+.tag-samples a:hover{color:#8E6C36;text-decoration:underline}
+.mag-hero .meta a{color:var(--gold-soft);border-bottom:1px solid rgba(201,160,99,.45)}
+.mag-nav a{white-space:nowrap}
