@@ -69,3 +69,15 @@
 - [민간임대 태그 칼럼](https://housering.co.kr/magazine/tag/private-rental/): 10년 민간임대 등 민간임대주택 제도와 임대사업자 의무를 정리한 칼럼입니다. (2편)
 
 - 매거진 모든 글의 하단에는 핵심 태그 4~6개가 연결되어 있고, 태그를 누르면 같은 주제의 정적 태그 페이지로 이동합니다.
+
+## 파주 그린델 블로그·소식 (/greendel/blog/)
+
+- [파주 그린델 블로그·소식](https://housering.co.kr/greendel/blog/): 조리읍 70세대 완성 마을 그린델의 분양 조건·공간·생활권
+- [파주 그린델 타운하우스 총정리 — 70세대 완성 마을, 실면적 50평 맞춤건축 5억 9,900만 원](https://housering.co.kr/greendel/blog/paju-greendel-townhouse-guide-2026/): 파주시 조리읍 통일로96번길 31-9, 1·2차 총 70세대가 이미 완성된 타운하우스 마을 그린델. 토지+건물 포함 실면적 50평 맞춤건축 5억 9,900만 원(취등록세 등 부대비용 별도), 지하 14평 멀티룸·세대별 벙커주차 2대·잔디마당·테라스, 철골 H빔+스틸하우스, 서울·고양 20~30분대 더블생활권을 정리했습니다.
+- [블로그 태그 전체](https://housering.co.kr/greendel/blog/tags/): 주제별 태그 허브
+- [파주 그린델 태그 글](https://housering.co.kr/greendel/blog/tag/paju-greendel/): 파주시 조리읍 70세대 완성형 타운하우스 그린델의 분양 조건과 생활권을 정리한 블로그 글입니다.
+- [파주 타운하우스 태그 글](https://housering.co.kr/greendel/blog/tag/paju-townhouse/): 파주시 조리읍·월롱면 일대 타운하우스의 주거 여건과 분양 정보를 정리한 블로그 글입니다.
+- [조리읍 태그 글](https://housering.co.kr/greendel/blog/tag/jori-eup/): 파주시 조리읍의 위치·생활권·교통 여건을 정리한 블로그 글입니다.
+- [50평 맞춤건축 태그 글](https://housering.co.kr/greendel/blog/tag/custom-build-50/): 실면적 50평 맞춤건축으로 짓는 그린델의 공간 구성과 공법을 정리한 블로그 글입니다.
+- [벙커주차 태그 글](https://housering.co.kr/greendel/blog/tag/bunker-parking/): 세대별 벙커주차 2대와 지하 14평 멀티룸 등 그린델의 기본 구성을 정리한 블로그 글입니다.
+- [공릉천 생활권 태그 글](https://housering.co.kr/greendel/blog/tag/gongneungcheon/): 공릉천 산책로·신밧드 식자재마트·파주삼릉 등 그린델 주변 생활권을 정리한 블로그 글입니다.
