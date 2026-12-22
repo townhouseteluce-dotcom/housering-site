@@ -110,6 +110,62 @@
   ]
 }
 </script>
+<style>
+/* ===== 2026-12-22: 최신 영상 갤러리 ===== */
+.vid-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:660px}
+.vid-grid.is-two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:460px}
+.vid-grid figure{margin:0}
+.vid-frame{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#0a1329;border:1px solid var(--line)}
+.vid-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0a1329}
+.vid-grid figcaption{margin-top:8px;font-size:12px;line-height:1.55;color:var(--muted)}
+@media (max-width:560px){
+  .vid-grid.is-scroll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:10px;padding-bottom:8px}
+  .vid-grid.is-scroll figure{flex:0 0 46%;scroll-snap-align:start}
+}
+@media (min-width:821px) and (max-width:1000px){.lp-nav{gap:14px;font-size:13px}.lp-nav + .header-actions{margin-left:12px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://housering.co.kr/lancity/#video-shorts-01",
+  "name": "서동탄역 랜시티 10년 민간임대 · 계약금 1,000만 원",
+  "description": "오산 외삼미동 서동탄역 랜시티 10년 민간임대 1,472세대. 계약금 1,000만 원, 4억대부터. 청약통장·취득세·재산세 부담 없이 입주. 상담 010-4825-7879.",
+  "thumbnailUrl": ["https://housering.co.kr/lancity/assets/shorts-01-poster.jpg"],
+  "uploadDate": "2026-12-13T11:45:00+09:00",
+  "duration": "PT14S",
+  "contentUrl": "https://housering.co.kr/lancity/assets/shorts-01.mp4",
+  "publisher": { "@type": "Organization", "name": "하우스링 HOUSE RING", "url": "https://housering.co.kr/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://housering.co.kr/lancity/#video-shorts-02",
+  "name": "서동탄역 랜시티 1,472세대 대단지 · 청약통장 불필요",
+  "description": "서동탄역 랜시티 1,472세대 대단지. 청약통장 필요 없음, 취득세·재산세 0원. 10년 민간임대, 계약금 1,000만 원. 상담 010-4825-7879.",
+  "thumbnailUrl": ["https://housering.co.kr/lancity/assets/shorts-02-poster.jpg"],
+  "uploadDate": "2026-12-13T11:45:00+09:00",
+  "duration": "PT15S",
+  "contentUrl": "https://housering.co.kr/lancity/assets/shorts-02.mp4",
+  "publisher": { "@type": "Organization", "name": "하우스링 HOUSE RING", "url": "https://housering.co.kr/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://housering.co.kr/lancity/#video-shorts-03",
+  "name": "서동탄역 랜시티 4억대부터 · 서동탄역 인근 10년 장기임대",
+  "description": "서동탄역 랜시티 10년 장기임대. 4억대부터, 계약금 1,000만 원. 오산 외삼미동 서동탄역 인근 1,472세대. 상담 010-4825-7879.",
+  "thumbnailUrl": ["https://housering.co.kr/lancity/assets/shorts-03-poster.jpg"],
+  "uploadDate": "2026-12-13T11:45:00+09:00",
+  "duration": "PT17S",
+  "contentUrl": "https://housering.co.kr/lancity/assets/shorts-03.mp4",
+  "publisher": { "@type": "Organization", "name": "하우스링 HOUSE RING", "url": "https://housering.co.kr/" }
+}
+</script>
 </head>
 <body>
 
@@ -142,6 +198,7 @@
       <a href="#exit">세 가지 출구</a>
       <a href="#tax">세금·청약</a>
       <a href="#type">타입</a>
+      <a href="#video">영상</a>
       <a href="#location">입지</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -348,6 +405,48 @@
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<section class="section tight" id="video">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow on-light">Video</span>
+        <h2 class="title">영상으로 먼저 보는<br><span class="thin">서동탄역 랜시티 10년 민간임대</span></h2>
+        <p class="lead">2026년 12월 최신 영상입니다. 잔여 세대와 보증금·임대료 조건은 전화 상담으로 확인해 주세요.</p>
+      </div>
+      <div class="sec-head-actions">
+        <a class="btn btn-line" href="tel:+821048257879"><svg aria-hidden="true"><use href="#i-phone"/></svg>영상 속 조건 문의</a>
+      </div>
+    </div>
+    <div class="vid-grid is-scroll">
+      <figure>
+        <div class="vid-frame">
+          <video controls playsinline preload="metadata" poster="assets/shorts-01-poster.jpg" aria-label="서동탄역 랜시티 10년 민간임대 · 계약금 1,000만 원 영상">
+            <source src="assets/shorts-01.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption>10년 민간임대 · 계약금 1,000만 원 · 4억대부터</figcaption>
+      </figure>
+      <figure>
+        <div class="vid-frame">
+          <video controls playsinline preload="metadata" poster="assets/shorts-02-poster.jpg" aria-label="서동탄역 랜시티 1,472세대 대단지 · 청약통장 불필요 영상">
+            <source src="assets/shorts-02.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption>1,472세대 대단지 · 청약통장 불필요 · 취득세·재산세 0원</figcaption>
+      </figure>
+      <figure>
+        <div class="vid-frame">
+          <video controls playsinline preload="metadata" poster="assets/shorts-03-poster.jpg" aria-label="서동탄역 랜시티 4억대부터 · 서동탄역 인근 영상">
+            <source src="assets/shorts-03.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption>10년 장기임대 · 1,000만 원 · 서동탄역 인근</figcaption>
+      </figure>
+    </div>
+    <p class="notice">영상 속 금액·조건은 상담 시점 기준으로 달라질 수 있습니다. 계약 전 시행사 서면으로 조건을 확인하시기 바랍니다.</p>
   </div>
 </section>
 
