@@ -7,7 +7,7 @@
 - 법인: (주)하우스링 · 대표 이명열 · 사업자등록번호 693-87-03853
 - 사업장 주소: 경기도 파주시 아리랑로 23-5 (금촌동)
 - 전시장: 경기도 파주시 파주로 725 (교하동 70-33)
-- 최근 갱신: 2026-12-23
+- 최근 갱신: 2026-12-24
 
 ## 현장 페이지
 
@@ -36,15 +36,15 @@
 ## 태그별 칼럼 (태그 허브)
 
 - [하우스링 매거진 태그 전체](https://housering.co.kr/magazine/tags/): 주제별 칼럼 모음 허브
-- [부동산정책 태그 칼럼](https://housering.co.kr/magazine/tag/policy/): 정부·국토교통부·금융위원회의 부동산 정책과 제도 변화를 계약 전에 확인할 숫자로 정리한 칼럼입니다. (25편)
+- [부동산정책 태그 칼럼](https://housering.co.kr/magazine/tag/policy/): 정부·국토교통부·금융위원회의 부동산 정책과 제도 변화를 계약 전에 확인할 숫자로 정리한 칼럼입니다. (26편)
 - [주택담보대출 태그 칼럼](https://housering.co.kr/magazine/tag/mortgage/): 주택담보대출 한도, 금리, LTV·DSR 규제를 공식 자료로 확인한 칼럼입니다. (4편)
 - [대출규제 태그 칼럼](https://housering.co.kr/magazine/tag/loan-regulation/): 스트레스 DSR, LTV, 고위험 주담대 위험가중치 등 대출 규제 변화를 정리한 칼럼입니다. (4편)
 - [금리 태그 칼럼](https://housering.co.kr/magazine/tag/interest-rate/): 한국은행 기준금리와 은행권 주담대·전세대출·전월세전환율 변화를 정리한 칼럼입니다. (6편)
-- [전세자금대출 태그 칼럼](https://housering.co.kr/magazine/tag/jeonse-loan/): 전세대출 보증비율, 한도, 금리 변화를 세입자 계산으로 정리한 칼럼입니다. (4편)
+- [전세자금대출 태그 칼럼](https://housering.co.kr/magazine/tag/jeonse-loan/): 전세대출 보증비율, 한도, 금리 변화를 세입자 계산으로 정리한 칼럼입니다. (5편)
 - [전월세 태그 칼럼](https://housering.co.kr/magazine/tag/jeonse-monthly/): 전세·월세 시장의 가격과 제도, 전월세전환율, 보증금 보호 제도를 정리한 칼럼입니다. (6편)
 - [청약 태그 칼럼](https://housering.co.kr/magazine/tag/subscription/): 청약 자격과 무순위·공공임대 공급 기준 등 청약 제도를 정리한 칼럼입니다. (3편)
-- [공공임대 태그 칼럼](https://housering.co.kr/magazine/tag/public-rental/): 행복주택·통합공공임대·공공매입임대 등 공공임대 공급과 조건을 정리한 칼럼입니다. (8편)
-- [주택공급 태그 칼럼](https://housering.co.kr/magazine/tag/housing-supply/): 수도권 주택 공급·착공·입주·분양 물량과 공급 대책을 정리한 칼럼입니다. (12편)
+- [공공임대 태그 칼럼](https://housering.co.kr/magazine/tag/public-rental/): 행복주택·통합공공임대·공공매입임대 등 공공임대 공급과 조건을 정리한 칼럼입니다. (9편)
+- [주택공급 태그 칼럼](https://housering.co.kr/magazine/tag/housing-supply/): 수도권 주택 공급·착공·입주·분양 물량과 공급 대책을 정리한 칼럼입니다. (13편)
 - [분양시장 태그 칼럼](https://housering.co.kr/magazine/tag/presale-market/): 수도권 분양 전망, 분양가, 청약 일정과 분양 시장 지표를 정리한 칼럼입니다. (5편)
 - [주택시장통계 태그 칼럼](https://housering.co.kr/magazine/tag/market-stats/): 한국부동산원 주간·월간 통계, 매매·전세·월세 가격 흐름을 정리한 칼럼입니다. (5편)
 - [세금 태그 칼럼](https://housering.co.kr/magazine/tag/tax/): 취득세·재산세·종부세·양도세 등 부동산 세제를 숫자로 정리한 칼럼입니다. (5편)
@@ -63,7 +63,7 @@
 - [교통호재 태그 칼럼](https://housering.co.kr/magazine/tag/transport/): 고속도로·철도 등 수도권 교통망 확충 계획을 정리한 칼럼입니다. (1편)
 - [위반건축물 태그 칼럼](https://housering.co.kr/magazine/tag/illegal-building/): 위반건축물 양성화 신청과 이행강제금 조건을 정리한 칼럼입니다. (1편)
 - [건축·토지 태그 칼럼](https://housering.co.kr/magazine/tag/land-building/): 건축물대장, 지적도·토지대장, 토지 거래·이용 기준을 정리한 칼럼입니다. (4편)
-- [청년주택 태그 칼럼](https://housering.co.kr/magazine/tag/youth-housing/): 청년월세 지원과 행복주택 등 청년 주거 지원을 정리한 칼럼입니다. (3편)
+- [청년주택 태그 칼럼](https://housering.co.kr/magazine/tag/youth-housing/): 청년월세 지원과 행복주택 등 청년 주거 지원을 정리한 칼럼입니다. (4편)
 - [HUG 태그 칼럼](https://housering.co.kr/magazine/tag/hug/): HUG 전세보증금 반환보증과 전월세 안심신탁 제도를 정리한 칼럼입니다. (1편)
 - [부동산허위광고 태그 칼럼](https://housering.co.kr/magazine/tag/real-estate-ad/): 허위광고·미등기 거래 등 부동산 계약 전 확인 사항을 정리한 칼럼입니다. (1편)
 - [민간임대 태그 칼럼](https://housering.co.kr/magazine/tag/private-rental/): 10년 민간임대 등 민간임대주택 제도와 임대사업자 의무를 정리한 칼럼입니다. (2편)
