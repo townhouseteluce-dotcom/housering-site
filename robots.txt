@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://housering.co.kr/sitemap.xml
+
+#DaumWebMasterTool:eae918ed3461d88b38ab4fe5037959e85d650fbb7bd017933ce81df9e32c52be:eTPF54DGjhfRYhIYZmI2MQ==
