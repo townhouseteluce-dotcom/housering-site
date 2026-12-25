@@ -7,7 +7,7 @@
 - 법인: (주)하우스링 · 대표 이명열 · 사업자등록번호 693-87-03853
 - 사업장 주소: 경기도 파주시 아리랑로 23-5 (금촌동)
 - 전시장: 경기도 파주시 파주로 725 (교하동 70-33)
-- 최근 갱신: 2026-12-25
+- 최근 갱신: 2026-12-26
 
 ## 현장 페이지
 
@@ -54,9 +54,9 @@
 - [토지거래허가구역 태그 칼럼](https://housering.co.kr/magazine/tag/land-permit-zone/): 토지거래허가구역 지정·연장·해제와 실거주 의무를 정리한 칼럼입니다. (3편)
 - [재건축·정비사업 태그 칼럼](https://housering.co.kr/magazine/tag/redevelopment/): 1기 신도시 특별정비구역, 도심 공공주택 복합사업 등 정비사업을 정리한 칼럼입니다. (2편)
 - [신도시 태그 칼럼](https://housering.co.kr/magazine/tag/new-town/): 3기 신도시 등 신도시 공급과 입주·분양 일정을 정리한 칼럼입니다. (2편)
-- [수도권 태그 칼럼](https://housering.co.kr/magazine/tag/capital-area/): 수도권 아파트·타운하우스 시장과 대출·공급·규제 조건을 정리한 칼럼입니다. (16편)
-- [타운하우스 태그 칼럼](https://housering.co.kr/magazine/tag/townhouse/): 타운하우스·연립·단독주택의 세금, 공시가격, 건축 기준을 정리한 칼럼입니다. (2편)
-- [단독주택 태그 칼럼](https://housering.co.kr/magazine/tag/detached-house/): 단독·다가구·다세대 주택의 건축·세제·양성화 기준을 정리한 칼럼입니다. (3편)
+- [수도권 태그 칼럼](https://housering.co.kr/magazine/tag/capital-area/): 수도권 아파트·타운하우스 시장과 대출·공급·규제 조건을 정리한 칼럼입니다. (17편)
+- [타운하우스 태그 칼럼](https://housering.co.kr/magazine/tag/townhouse/): 타운하우스·연립·단독주택의 세금, 공시가격, 건축 기준을 정리한 칼럼입니다. (3편)
+- [단독주택 태그 칼럼](https://housering.co.kr/magazine/tag/detached-house/): 단독·다가구·다세대 주택의 건축·세제·양성화 기준을 정리한 칼럼입니다. (4편)
 - [지식산업센터 태그 칼럼](https://housering.co.kr/magazine/tag/knowledge-industry-center/): 지식산업센터 공실과 주거 전환, LH 공공임대 매입 조건을 정리한 칼럼입니다. (1편)
 - [은퇴자마을 태그 칼럼](https://housering.co.kr/magazine/tag/retiree-village/): 2027년 은퇴자마을법과 고령자 주거 지원 제도를 정리한 칼럼입니다. (1편)
 - [고속도로 태그 칼럼](https://housering.co.kr/magazine/tag/highway/): 제3차 고속도로 건설계획 등 수도권 고속도로·국도망 계획을 정리한 칼럼입니다. (1편)
@@ -67,6 +67,9 @@
 - [HUG 태그 칼럼](https://housering.co.kr/magazine/tag/hug/): HUG 전세보증금 반환보증과 전월세 안심신탁 제도를 정리한 칼럼입니다. (1편)
 - [부동산허위광고 태그 칼럼](https://housering.co.kr/magazine/tag/real-estate-ad/): 허위광고·미등기 거래 등 부동산 계약 전 확인 사항을 정리한 칼럼입니다. (1편)
 - [민간임대 태그 칼럼](https://housering.co.kr/magazine/tag/private-rental/): 10년 민간임대 등 민간임대주택 제도와 임대사업자 의무를 정리한 칼럼입니다. (2편)
+- [용인전원주택 태그 칼럼](https://housering.co.kr/magazine/tag/yongin-house/): 용인 처인구 전원주택·단독형(텔루체·센트루체)의 분양가와 땅·마당·주차 조건을 정리한 칼럼입니다. (1편)
+- [파주타운하우스 태그 칼럼](https://housering.co.kr/magazine/tag/paju-townhouse/): 파주 그린델·아리아 타운하우스 등 파주 타운하우스의 분양가와 입지·면적을 정리한 칼럼입니다. (1편)
+- [처인구 태그 칼럼](https://housering.co.kr/magazine/tag/cheoin-gu/): 용인특례시 처인구의 반도체 클러스터·교통망과 아파트·단독형 가격을 정리한 칼럼입니다. (1편)
 
 - 매거진 모든 글의 하단에는 핵심 태그 4~6개가 연결되어 있고, 태그를 누르면 같은 주제의 정적 태그 페이지로 이동합니다.
 

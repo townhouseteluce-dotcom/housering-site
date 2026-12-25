@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://housering.co.kr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/yongin-paju-detached-compare-1226/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/housing-outlook-2027/</loc>
@@ -97,7 +102,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -192,7 +197,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tags/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -287,17 +292,17 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/capital-area/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/townhouse/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/detached-house/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -348,6 +353,21 @@
   <url>
     <loc>https://housering.co.kr/magazine/tag/private-rental/</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/yongin-house/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/paju-townhouse/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/cheoin-gu/</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
