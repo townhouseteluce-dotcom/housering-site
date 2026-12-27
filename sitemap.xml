@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://housering.co.kr/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/metro-apt-deposit-compare-1228/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/move-in-checklist-2027/</loc>
@@ -107,7 +112,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -202,7 +207,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tags/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -373,6 +378,46 @@
   <url>
     <loc>https://housering.co.kr/magazine/tag/cheoin-gu/</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/capital-apt/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/deposit-10m/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/seodongtan-lancity/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/hyangnam-swicen/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/uijeongbu-hive/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/private-lease-10y/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/midpayment-nointerest/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/local-housing-assoc/</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
