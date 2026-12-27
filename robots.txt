@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /report/
+Disallow: /greendel/report/
 
 Sitemap: https://housering.co.kr/sitemap.xml
 
