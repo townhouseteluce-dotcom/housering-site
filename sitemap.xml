@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://housering.co.kr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/5th-national-rail-plan-1230/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/metro-south-2026-year-end-1229/</loc>
@@ -117,7 +122,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -212,12 +217,12 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tags/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/policy/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -257,7 +262,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/housing-supply/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -307,7 +312,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/capital-area/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -337,7 +342,7 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/transport/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -437,7 +442,12 @@
   </url>
   <url>
     <loc>https://housering.co.kr/magazine/tag/gyeonggang-line/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://housering.co.kr/magazine/tag/national-rail-plan/</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
